@@ -152,6 +152,54 @@
     color:var(--chili);font-weight:800;font-family:'Bricolage Grotesque',sans-serif;
   }
 
+  /* ---------- production process ---------- */
+  .process{background:var(--paper);}
+  .process h2{font-size:clamp(26px,4vw,38px);font-weight:800;margin-bottom:18px;max-width:26ch;}
+  .process > .wrap > p.lede{max-width:62ch;color:#3E4A43;font-size:17px;margin-bottom:36px;}
+  .process-summary{
+    border-radius:var(--radius);overflow:hidden;margin-bottom:56px;
+    box-shadow:0 18px 40px rgba(10,53,39,.18);
+    position:relative;
+  }
+  .process-summary img{width:100%;height:auto;display:block;max-height:440px;object-fit:cover;}
+  .process-summary figcaption{
+    position:absolute;left:0;right:0;bottom:0;
+    background:linear-gradient(transparent,rgba(10,53,39,.92));
+    color:#fff;padding:42px 24px 18px;font-size:14px;
+  }
+  .stage{
+    display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:center;
+    padding:38px 0;border-top:1px solid var(--line);
+  }
+  .stage:nth-child(even){grid-template-columns:1.1fr 1fr;}
+  .stage:nth-child(even) .stage-media{order:2;}
+  .stage-num{
+    font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:13px;
+    color:var(--paper);background:var(--forest);
+    padding:4px 12px;border-radius:999px;display:inline-block;margin-bottom:14px;
+    letter-spacing:.08em;text-transform:uppercase;
+  }
+  .stage h3{font-size:clamp(20px,3vw,26px);margin-bottom:10px;}
+  .stage p{font-size:15.5px;color:#3E4A43;}
+  .stage .stage-note{
+    margin-top:12px;font-size:13.5px;color:var(--forest);
+    background:var(--amber-soft);border-radius:8px;padding:8px 12px;display:inline-block;
+  }
+  .stage-media{display:grid;gap:14px;}
+  .stage-media.duo{grid-template-columns:1fr 1fr;}
+  .stage-media img{
+    width:100%;height:100%;min-height:180px;max-height:300px;object-fit:cover;
+    border-radius:12px;display:block;
+    box-shadow:0 10px 26px rgba(10,53,39,.15);
+    background:var(--line);
+  }
+  @media (max-width:760px){
+    .stage, .stage:nth-child(even){grid-template-columns:1fr;gap:18px;}
+    .stage:nth-child(even) .stage-media{order:0;}
+    .stage-media.duo{grid-template-columns:1fr 1fr;}
+    .stage-media img{min-height:130px;max-height:200px;}
+  }
+
   /* ---------- steps ---------- */
   .steps{background:var(--paper-alt);}
   .steps ol{
@@ -285,6 +333,101 @@
         <p>Your packaging is produced on modern printing and lamination lines under certified quality standards, and I follow the order through to delivery.</p>
       </li>
     </ol>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <span class="eyebrow">Behind your packaging</span>
+    <h2>See exactly what you're paying for.</h2>
+    <p class="lede">
+      Quality packaging doesn't happen by accident — it moves through five precision stages on modern
+      industrial lines before it ever holds your product. Here's the journey your packaging takes,
+      so you know the value behind every pouch, sachet and label.
+    </p>
+
+    <figure class="process-summary">
+      <img src="/general_package_production_summary.webp" alt="Overview of the flexible packaging production line" loading="lazy">
+      <figcaption>From raw material to finished packaging — every stage under one certified roof, right here in Ghana.</figcaption>
+    </figure>
+
+    <div class="stage">
+      <div>
+        <span class="stage-num">Stage 01</span>
+        <h3>Extrusion — where the film is born</h3>
+        <p>
+          Food-grade resin is melted and blown into wide, multi-layer plastic film. Those layers are the
+          secret: each one adds strength, flexibility or barrier protection, so the film that carries your
+          product is engineered — not just "plastic."
+        </p>
+      </div>
+      <div class="stage-media duo">
+        <img src="/extrusion_machine1.webp" alt="Blown film extrusion machine" loading="lazy">
+        <img src="/extrusion_machine2.webp" alt="Multi-layer film extrusion line" loading="lazy">
+      </div>
+    </div>
+
+    <div class="stage">
+      <div>
+        <span class="stage-num">Stage 02</span>
+        <h3>Printing — your brand comes alive</h3>
+        <p>
+          Your artwork is engraved onto printing cylinders and transferred to the film in rich, precise
+          multi-colour print. This is industrial-grade printing — the same class used by the biggest
+          brands on the shelf — so your colours stay sharp and consistent on every single pack.
+        </p>
+      </div>
+      <div class="stage-media">
+        <img src="/printing_machine.webp" alt="Industrial rotogravure printing press" loading="lazy">
+      </div>
+    </div>
+
+    <div class="stage">
+      <div>
+        <span class="stage-num">Stage 03</span>
+        <h3>Lamination — protection for your product</h3>
+        <p>
+          For products that need extra defence — against moisture, oxygen, light or aroma loss — the printed
+          film is bonded to additional barrier layers. This is what keeps spices fresh, chips crispy and
+          liquids sealed through months on the shelf.
+        </p>
+        <span class="stage-note">Applied depending on your product — we advise you on exactly what yours needs.</span>
+      </div>
+      <div class="stage-media">
+        <img src="/True_Lamination_machine.webp" alt="Film lamination machine" loading="lazy">
+      </div>
+    </div>
+
+    <div class="stage">
+      <div>
+        <span class="stage-num">Stage 04</span>
+        <h3>Inspection — nothing weak gets through</h3>
+        <p>
+          Every roll passes through inspection, where print quality and material defects are caught and
+          corrected before your packaging moves on. It's why certified packaging looks and performs the
+          same on pack number 10 and pack number 10,000.
+        </p>
+      </div>
+      <div class="stage-media">
+        <img src="/Inspection_machine.png" alt="Automated print and film inspection machine" loading="lazy">
+      </div>
+    </div>
+
+    <div class="stage">
+      <div>
+        <span class="stage-num">Stage 05</span>
+        <h3>Slitting — cut to your exact size</h3>
+        <p>
+          Finally, the wide printed rolls are precision-cut into the exact widths and formats your filling
+          process needs — ready-to-use rolls, pouches or sachets, delivered ready for your product.
+        </p>
+      </div>
+      <div class="stage-media duo">
+        <img src="/Slitting_machine1.webp" alt="Roll slitting machine" loading="lazy">
+        <img src="/Slitting_machine2.jpg" alt="Precision slitting of printed film rolls" loading="lazy">
+      </div>
+    </div>
+
   </div>
 </section>
 
