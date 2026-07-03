@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upgrade Your Product Packaging — Made in Ghana</title>
+<meta name="description" content="Professional flexible packaging for Ghanaian food, beverage and consumer brands. Branded pouches, sachets, labels and films produced locally. Talk to a packaging agent today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14231C;
+    --forest:#0F4C3A;
+    --forest-deep:#0A3527;
+    --amber:#EE9B2E;
+    --amber-soft:#FBE8C9;
+    --chili:#D64027;
+    --paper:#FFFFFF;
+    --paper-alt:#F5F3EC;
+    --line:#DDD8CC;
+    --radius:14px;
+    --max:1080px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{animation:none !important;transition:none !important;}
+  }
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.6;
+    font-size:16px;
+  }
+  h1,h2,h3{font-family:'Bricolage Grotesque','Inter',sans-serif;line-height:1.12;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px;}
+  .eyebrow{
+    display:inline-block;
+    font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--amber);margin-bottom:14px;
+  }
+  section{padding:72px 0;}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;}
+
+  /* ---------- header ---------- */
+  header{
+    background:var(--forest-deep);
+    color:#fff;
+    padding:14px 0;
+    position:sticky;top:0;z-index:20;
+  }
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+  .brand{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:18px;letter-spacing:.01em;}
+  .brand span{color:var(--amber);}
+  .header-cta{
+    background:var(--amber);color:var(--forest-deep);
+    font-weight:600;font-size:14px;
+    padding:9px 18px;border-radius:999px;text-decoration:none;white-space:nowrap;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:linear-gradient(178deg,var(--forest-deep) 0%,var(--forest) 90%);
+    color:#fff;
+    padding:84px 0 0;
+    overflow:hidden;
+  }
+  .hero h1{
+    font-size:clamp(34px,6vw,58px);
+    font-weight:800;
+    max-width:15ch;
+    margin-bottom:20px;
+  }
+  .hero h1 em{font-style:normal;color:var(--amber);}
+  .hero p.lede{
+    max-width:52ch;font-size:clamp(16px,2.2vw,19px);color:#E9EFEA;margin-bottom:32px;
+  }
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:64px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:14px 26px;border-radius:999px;text-decoration:none;
+    font-weight:600;font-size:16px;transition:transform .15s ease;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-whatsapp{background:#25D366;color:#08331B;}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.45);color:#fff;}
+  .btn svg{flex:none;}
+
+  /* ---------- signature: pouch shelf ---------- */
+  .shelf-label{
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:#BFD3C9;margin-bottom:18px;
+  }
+  .shelf{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+    gap:16px;align-items:end;
+    padding-bottom:0;
+  }
+  .pouch{
+    --pc:#E8DFCB;
+    background:linear-gradient(160deg,var(--pc) 0%,color-mix(in srgb,var(--pc) 78%,black) 100%);
+    border-radius:10px 10px 16px 16px;
+    padding:18px 12px 14px;
+    color:var(--ink);
+    position:relative;
+    min-height:150px;
+    display:flex;flex-direction:column;justify-content:flex-end;
+    box-shadow:0 10px 24px rgba(0,0,0,.28);
+  }
+  .pouch::before{ /* heat-seal strip */
+    content:"";position:absolute;top:6px;left:8px;right:8px;height:7px;
+    border-top:1.5px dashed rgba(0,0,0,.28);
+    border-bottom:1.5px dashed rgba(0,0,0,.18);
+  }
+  .pouch::after{ /* tear notch */
+    content:"";position:absolute;top:14px;right:-1px;
+    border:5px solid transparent;border-right-color:var(--forest);
+  }
+  .pouch strong{font-family:'Bricolage Grotesque',sans-serif;font-size:15px;display:block;}
+  .pouch small{font-size:12px;opacity:.72;}
+  .shelf-board{
+    height:14px;background:var(--forest-deep);
+    border-radius:8px 8px 0 0;margin-top:-4px;
+    box-shadow:0 -6px 18px rgba(0,0,0,.25);
+  }
+
+  /* ---------- why it matters ---------- */
+  .why{background:var(--paper);}
+  .why h2, .steps h2, .offer h2, .contact h2{
+    font-size:clamp(26px,4vw,38px);font-weight:800;margin-bottom:18px;max-width:24ch;
+  }
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:36px;}
+  .why-card{
+    border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 24px;background:var(--paper);
+  }
+  .why-card h3{font-size:19px;margin-bottom:10px;}
+  .why-card p{font-size:15px;color:#3E4A43;}
+  .why-card .tick{
+    width:34px;height:34px;border-radius:9px;background:var(--amber-soft);
+    display:flex;align-items:center;justify-content:center;margin-bottom:16px;
+    color:var(--chili);font-weight:800;font-family:'Bricolage Grotesque',sans-serif;
+  }
+
+  /* ---------- steps ---------- */
+  .steps{background:var(--paper-alt);}
+  .steps ol{
+    list-style:none;counter-reset:step;
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:22px;margin-top:36px;
+  }
+  .steps li{
+    counter-increment:step;
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 24px;position:relative;
+  }
+  .steps li::before{
+    content:counter(step,decimal-leading-zero);
+    font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:15px;
+    color:var(--paper);background:var(--forest);
+    padding:3px 10px;border-radius:999px;
+    display:inline-block;margin-bottom:14px;
+  }
+  .steps h3{font-size:18px;margin-bottom:8px;}
+  .steps p{font-size:15px;color:#3E4A43;}
+
+  /* ---------- offer / why me ---------- */
+  .offer{background:var(--forest-deep);color:#fff;}
+  .offer .eyebrow{color:var(--amber);}
+  .offer p.lede{color:#DCE6DF;max-width:60ch;font-size:17px;}
+  .offer ul{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;list-style:none;}
+  .offer li{
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+    border-radius:12px;padding:16px 18px;font-size:15px;color:#EAF1EC;
+    display:flex;gap:12px;align-items:flex-start;
+  }
+  .offer li::before{content:"✓";color:var(--amber);font-weight:700;flex:none;}
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--paper);text-align:center;}
+  .contact p.lede{max-width:56ch;margin:0 auto 34px;color:#3E4A43;font-size:17px;}
+  .contact .cta-row{justify-content:center;margin-bottom:26px;}
+  .btn-call{background:var(--forest);color:#fff;}
+  .contact .fineprint{font-size:13px;color:#6B7A70;}
+
+  footer{
+    background:var(--forest-deep);color:#B9CCC1;
+    padding:26px 0;font-size:13px;text-align:center;
+  }
+  footer strong{color:#fff;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">Packaging<span>Link</span> Ghana</div>
+    <a class="header-cta" href="https://wa.me/233555972390?text=Hello%2C%20I%20saw%20your%20packaging%20ad%20and%20I%27m%20interested">Chat on WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">For food, beverage &amp; consumer product makers in Ghana</span>
+    <h1>Your product is good.<br>Your <em>packaging</em> should say so.</h1>
+    <p class="lede">
+      I connect growing Ghanaian brands to professional, internationally certified flexible-packaging
+      production — branded pouches, sachets, labels and films made right here in Ghana. No importing,
+      no forex stress, no guesswork. I manage the whole process for you, from design specs to delivery.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-whatsapp" href="https://wa.me/233555972390?text=Hello%2C%20I%20saw%20your%20packaging%20ad%20and%20I%27m%20interested">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+        WhatsApp me now
+      </a>
+      <a class="btn btn-ghost" href="#how">See how it works</a>
+    </div>
+
+    <p class="shelf-label">What we can package for you</p>
+    <div class="shelf">
+      <div class="pouch" style="--pc:#F3C64B"><strong>Spices &amp; sauces</strong><small>Shito, pepper, seasoning</small></div>
+      <div class="pouch" style="--pc:#E88F5A"><strong>Snacks</strong><small>Chips, chin chin, nuts</small></div>
+      <div class="pouch" style="--pc:#9FC7E8"><strong>Water &amp; drinks</strong><small>Sachet film, labels</small></div>
+      <div class="pouch" style="--pc:#CBAA84"><strong>Flour &amp; cereals</strong><small>Gari, rice, mixes</small></div>
+      <div class="pouch" style="--pc:#BFD8B0"><strong>Home &amp; care</strong><small>Detergents, cosmetics</small></div>
+    </div>
+    <div class="shelf-board"></div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <span class="eyebrow">Why packaging matters</span>
+    <h2>Packaging is not a cost. It is a sales tool.</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="tick">1</div>
+        <h3>Win the shelf</h3>
+        <p>On a supermarket shelf your package sells before anyone tastes the product. Professionally printed, branded packaging gets picked up first — and lets you charge what your quality deserves.</p>
+      </div>
+      <div class="why-card">
+        <div class="tick">2</div>
+        <h3>Protect your product</h3>
+        <p>The right laminated films keep moisture, air and light out. Longer shelf life means fewer returns, wider distribution and confident retailers.</p>
+      </div>
+      <div class="why-card">
+        <div class="tick">3</div>
+        <h3>Open export doors</h3>
+        <p>Certified, food-safe packaging is a requirement for many export and formal retail channels. Upgrading your packaging is a real step toward ECOWAS, AfCFTA and diaspora markets.</p>
+      </div>
+      <div class="why-card">
+        <div class="tick">4</div>
+        <h3>Produce locally</h3>
+        <p>Local production means shorter lead times, no shipping delays, no dollar payments for imports, and someone nearby who answers when you call.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="how">
+  <div class="wrap">
+    <span class="eyebrow">How it works</span>
+    <h2>From idea to finished packaging, in three steps.</h2>
+    <ol>
+      <li>
+        <h3>We talk</h3>
+        <p>Tell me your product, your current packaging and your target market. I'll advise on the right format — pouch, sachet, label or film — and realistic minimum quantities.</p>
+      </li>
+      <li>
+        <h3>Samples &amp; quote</h3>
+        <p>You receive material samples and a clear quotation. We refine your artwork and specifications until you are satisfied — before anything goes to production.</p>
+      </li>
+      <li>
+        <h3>Production &amp; delivery</h3>
+        <p>Your packaging is produced on modern printing and lamination lines under certified quality standards, and I follow the order through to delivery.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="offer">
+  <div class="wrap">
+    <span class="eyebrow">Why work through me</span>
+    <h2>One contact person. The whole process handled.</h2>
+    <p class="lede">
+      Dealing with a factory directly means technical jargon, specification forms and chasing follow-ups.
+      I sit between you and production so you don't have to. You focus on making and selling your product —
+      I make sure the packaging side simply works.
+    </p>
+    <ul>
+      <li>Honest guidance on formats, materials and minimum order quantities</li>
+      <li>Access to internationally certified, food-safe production in Ghana</li>
+      <li>Help translating your brand and artwork into print-ready specifications</li>
+      <li>One person following up on your samples, quotes and delivery dates</li>
+      <li>No obligation — the first conversation and advice cost you nothing</li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow">Get started</span>
+    <h2>Ready to upgrade your packaging?</h2>
+    <p class="lede">
+      Send a message with your product type and a photo of your current packaging if you have one.
+      I'll respond with honest advice on what's possible and what it would take.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-whatsapp" href="https://wa.me/233555972390?text=Hello%2C%20I%20saw%20your%20packaging%20ad%20and%20I%27m%20interested">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <a class="btn btn-call" href="tel:+233555972390">Call +233 55 597 2390</a>
+    </div>
+    <p class="fineprint">Or email: <a href="mailto:agbesiinnocentbz1@gmail.com">agbesiinnocentbz1@gmail.com</a> · Based in Accra / Tema, serving all of Ghana</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong>PackagingLink Ghana</strong> · Independent packaging agent · © 2026
+  </div>
+</footer>
+
+</body>
+</html>
